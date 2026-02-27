@@ -12,9 +12,12 @@ metadata:
         bins: ["opencode"]
 ---
 
-# BMAD-METHOD v2.0 for OpenClaw
+# BMAD-METHOD v3.0 (EVO) for OpenClaw
 
-**优化版多Agent敏捷开发框架** - 专为Kimi 2.5多模态能力增强
+**进化版多Agent敏捷开发框架** - 约束驱动 + 决策记录 + 复盘优化
+
+> v3.0 在 v2.0 基础上增加：约束驱动开发、决策记录、自反思、复盘优化
+> v2.0 特性：UX两次介入、Kimi 2.5多模态、并行开发优化（仍保留）
 
 ## 什么是 BMAD-METHOD v2.0？
 
